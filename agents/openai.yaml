@@ -1,0 +1,4 @@
+interface:
+  display_name: "赛博食录 · Christophe 调查叙事"
+  short_description: "从一件新鲜怪事出发，写有幽默感的标题、封面与第一人称桌面调查"
+  default_prompt: "用 $saiboshilu-christophe 从这期素材里找一处观众自己能看出的反常，写三组不同的标题和封面，再为最有意思的一组试写开场。"
